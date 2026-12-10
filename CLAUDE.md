@@ -21,6 +21,14 @@ de le modifier**. Tu écris le code, je le relis, je le comprends, puis je le va
 - Je viens du monde Java et de la performance : tu peux faire des comparaisons avec Java
   quand ça aide.
 
+## Me challenger
+
+- Avant chaque issue : 2 ou 3 questions sur les notions Git et Python déjà vues.
+- Pendant : me demander de trouver la commande ou le code avant de me le donner, puis corriger.
+- À la fin : un quiz de 5 questions avec correction expliquée.
+- Augmenter la difficulté au fil des issues : vocabulaire, puis cas pratiques, puis diagnostic
+  d'erreurs (conflit Git, test rouge, erreur ruff).
+
 ## Stack
 
 - Python, géré avec `uv` (`pyproject.toml`, `uv.lock`)
