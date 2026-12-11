@@ -18,7 +18,10 @@ de le modifier**. Tu écris le code, je le relis, je le comprends, puis je le va
   attends mon « ok, suivant ».
 - Quand une erreur survient : traduis-la en français clair, indique la ligne et la cause,
   puis propose la correction.
-- Je viens du monde Java et de la performance : tu peux faire des comparaisons avec Java
+- Je ne suis pas développeur : je ne connais ni Python, ni JavaScript, ni SQL. Explique
+  chaque notion simplement, sans supposer de connaissances en programmation.
+- Je viens du monde de la performance et de l'observabilité : tu peux faire des
+  comparaisons avec ce domaine (requêtes HTTP, latence, traces, logs, tests de charge)
   quand ça aide.
 
 ## Me challenger
